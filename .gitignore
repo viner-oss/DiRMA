@@ -1,0 +1,8 @@
+data/
+Result/
+__pycache__/
+.idea/
+*.pth
+*.py[cod]
+RadImageNet_pytorch/
+script/
